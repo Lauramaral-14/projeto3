@@ -28,7 +28,7 @@ h3 {
     color: #A94F7B;
     font-family: Georgia, serif;
     font-size: 18px;
-    text-align: left-side;
+    text-align: center;
 }
 
 img {
@@ -68,7 +68,7 @@ li {
 }
 
 p {
-    text-align: left;
+    text-align: center;
 }
 
 a {

@@ -1,68 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt">
-	<head>
+<head>
 	<meta charset="UTF-8">
-		<title>Variáveis, Constantes e Tipos Primitivos</title>
-		<link rel="stylesheet" href="estilos.css">
-		<script src="script.js" defer></script>
-	</head>
-	<body>
-		<header>
-		<h2>Variáveis, Constantes e Tipos Primitivos</h2>
-		</header>
-	<main>
-	<div>
-		<h2>1. O que são as variáveis e constantes?</h2>
-		<p><strong>Variável (let):</strong> é uma variável cujo valor pode ser alterado.</p>
-		    <pre>
-let idade = 16;
-console.log(idade); // 16 
-
-idade = 17;
-console.log(idade); // 17
-			</pre>
-			
-		<p><strong>Constante (const):</strong> guarda um valor que não pode ser alterado.</p>
-            <pre>
-const escola = "Vergílio Ferreira";
-			</pre>
-	</div>
-	
-    <div>	
-		<h2>2. Regras camelCase</h2>
-		<p>O camelCase é um padrão de escrita utilizado para dar nomes a variáveis e funções em linguagens de programação, como JavaScript</p>
-			<ul>
-				<li>A primeira palavra começa com letra minúscula (nome);</li>
-				<li>As palavras seguintes começam com letra maiúscula (nomeCompleto);</li>
-				<li>Não se utilizam espaços, hífenes ou underscores.</li>
-			</ul>
-			
-            <pre>
-let nomeCompleto = "Ana Silva";
-let alunoAtivo = true;
-			</pre>
-	</div>
-	
-	<div>
-		<h2>3. Tipos primitivos</h2>
-		
-		<p>Os tipos primitivos em JavaScript são os tipos de dados básicos que permitem identificar que tipo de valor está guardado numa variável.</p>
-            <ul>
-                <li><strong>String:</strong> representa uma sequência de caracteres, ou seja, texto. Exemplo: <code>"Olá"</code>.</li>
-                <li><strong>Number:</strong> representa valores numéricos, incluindo números inteiros e decimais. Exemplo: <code>15</code>.</li>
-                <li><strong>Boolean:</strong> representa um valor lógico que só pode ser verdadeiro ou falso, <code>true</code> ou <code>false</code>.</li>
-                <li><strong>Undefined:</strong> variável declarada sem valor.</li>
-            </ul>
-			
-		<h2>4. Exemplo: perfil de um aluno</h2>
-			<button onclick="mostrarPerfil()">Mostrar perfil</button>
-			<div id="resultado">
-			<p>Os resultados vão aparecer aqui.</p>
-		</div>
-	</div>		
-		</main>
-	<footer>
-      <h3>Projeto 3 - Joana Boavida, Laura Amaral e Inês Jesus</h3>
-    </footer>
-	</body>
+	<title>Variáveis, Constantes e Tipos Primitivos</title>
+	<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+	<h2>Perfil de um aluno</h2>
+	<button onclick="mostrarPerfil()">Mostrar perfil</button>
+	<p id="resultado"></p>
+	<script src="script.js"></script>
+<footer>
+	<h3>Projeto 3 - Joana Boavida, Laura Amaral e Inês Jesus</h3>
+</footer>
+</body>
 </html>
